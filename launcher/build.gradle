@@ -21,10 +21,10 @@ android {
 
     defaultConfig {
         applicationId "com.littlewok.tablebattle"
-        versionName "2.0.7"
+        versionName "2.0.10"
         minSdk 29
         targetSdk 35
-        versionCode 20008
+        versionCode 20011
 
         ndk {
             abiFilters "arm64-v8a"
