@@ -108,7 +108,7 @@ tasks.register('buildIl2Cpp') {
 android {
    sourceSets {
        main {
-           jni.srcDirs = ["src/main/Il2CppOutputProject"]
+           jni.srcDirs = []
        }
    }
 }
